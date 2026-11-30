@@ -1,0 +1,271 @@
+﻿line,station_name
+Red,Shaheed Sthal (New Bus Adda)
+Red,Hindon River
+Red,Arthala
+Red,Mohan Nagar
+Red,Shyam Park
+Red,Major Mohit Sharma Rajendra Nagar
+Red,Raj Bagh
+Red,Shaheed Nagar
+Red,Dilshad Garden
+Red,Jhilmil
+Red,Mansarovar Park
+Red,Shahdara
+Red,Welcome
+Red,Seelampur
+Red,Shastri Park
+Red,Kashmere Gate
+Red,Tis Hazari
+Red,Pul Bangash
+Red,Pratap Nagar
+Red,Shastri Nagar
+Red,Inderlok
+Red,Kanhaiya Nagar
+Red,Keshav Puram
+Red,Netaji Subhash Place
+Red,Kohat Enclave
+Red,Madhuban Chowk (Pitampura)
+Red,Rohini East
+Red,Rohini West
+Red,Rithala
+Yellow,Samaypur Badli
+Yellow,"Rohini Sector 18, 19"
+Yellow,Haiderpur Badli Mor
+Yellow,Jahangirpuri
+Yellow,Adarsh Nagar
+Yellow,Azadpur
+Yellow,Model Town
+Yellow,Guru Tegh Bahadur Nagar
+Yellow,Vishwavidyalaya
+Yellow,Vidhan Sabha
+Yellow,Civil Lines
+Yellow,Kashmere Gate
+Yellow,Chandni Chowk
+Yellow,Chawri Bazar
+Yellow,New Delhi
+Yellow,Rajiv Chowk
+Yellow,Patel Chowk
+Yellow,Central Secretariat
+Yellow,Udyog Bhawan
+Yellow,Lok Kalyan Marg
+Yellow,Jor Bagh
+Yellow,Dilli Haat – INA
+Yellow,AIIMS
+Yellow,Green Park
+Yellow,Hauz Khas
+Yellow,Malviya Nagar
+Yellow,Saket
+Yellow,Qutab Minar
+Yellow,Chhatarpur
+Yellow,Sultanpur
+Yellow,Ghitorni
+Yellow,Arjan Garh
+Yellow,Guru Dronacharya
+Yellow,Sikanderpur
+Yellow,MG Road
+Yellow,IFFCO Chowk
+Yellow,Millennium City Centre Gurugram
+Blue,Dwarka Sector 21
+Blue,Dwarka Sector 8
+Blue,Dwarka Sector 9
+Blue,Dwarka Sector 10
+Blue,Dwarka Sector 11
+Blue,Dwarka Sector 12
+Blue,Dwarka Sector 13
+Blue,Dwarka Sector 14
+Blue,Dwarka
+Blue,Dwarka Mor
+Blue,Nawada
+Blue,Uttam Nagar West
+Blue,Uttam Nagar East
+Blue,Janakpuri West
+Blue,Janakpuri East
+Blue,Tilak Nagar
+Blue,Subhash Nagar
+Blue,Tagore Garden
+Blue,Rajouri Garden
+Blue,Ramesh Nagar
+Blue,Moti Nagar
+Blue,Kirti Nagar
+Blue,Shadipur
+Blue,Patel Nagar
+Blue,Rajendra Place
+Blue,Karol Bagh
+Blue,Jhandewalan
+Blue,Ramakrishna Ashram Marg
+Blue,Rajiv Chowk
+Blue,Barakhamba Road
+Blue,Mandi House
+Blue,Supreme Court
+Blue,Indraprastha
+Blue,Yamuna Bank
+Blue,Akshardham
+Blue,Mayur Vihar Phase-1
+Blue,Mayur Vihar Extension
+Blue,New Ashok Nagar
+Blue,Noida Sector 15
+Blue,Noida Sector 16
+Blue,Noida Sector 18
+Blue,Botanical Garden
+Blue,Golf Course
+Blue,Noida City Centre
+Blue,Noida Sector 34
+Blue,Noida Sector 52
+Blue,Noida Sector 61
+Blue,Noida Sector 59
+Blue,Noida Sector 62
+Blue,Noida Electronic City
+Blue,Laxmi Nagar
+Blue,Nirman Vihar
+Blue,Preet Vihar
+Blue,Karkarduma
+Blue,Anand Vihar
+Blue,Kaushambi
+Blue,Vaishali
+Green,Inderlok
+Green,Ashok Park Main
+Green,Satguru Ram Singh Marg
+Green,Kirti Nagar
+Green,Punjabi Bagh
+Green,Punjabi Bagh West
+Green,Shivaji Park
+Green,Madipur
+Green,Paschim Vihar East
+Green,Paschim Vihar West
+Green,Peera Garhi
+Green,Udyog Nagar
+Green,Maharaja Surajmal Stadium
+Green,Nangloi
+Green,Nangloi Railway Station
+Green,Rajdhani Park
+Green,Mundka
+Green,Mundka Industrial Area
+Green,Ghevra Metro Station
+Green,Tikri Kalan
+Green,Tikri Border
+Green,Pandit Shree Ram Sharma
+Green,Bahadurgarh City
+Green,Brigadier Hoshiar Singh
+Violet,Kashmere Gate
+Violet,Lal Quila
+Violet,Jama Masjid
+Violet,Delhi Gate
+Violet,ITO
+Violet,Mandi House
+Violet,Janpath
+Violet,Central Secretariat
+Violet,Khan Market
+Violet,Jawaharlal Nehru Stadium
+Violet,Jangpura
+Violet,Lajpat Nagar
+Violet,Moolchand
+Violet,Kailash Colony
+Violet,Nehru Place
+Violet,Kalkaji Mandir
+Violet,Govind Puri
+Violet,Harkesh Nagar Okhla
+Violet,Jasola Apollo
+Violet,Sarita Vihar
+Violet,Mohan Estate
+Violet,Tughlakabad
+Violet,Badarpur Border
+Violet,Sarai
+Violet,NHPC Chowk
+Violet,Mewala Maharajpur
+Violet,Sector 28
+Violet,Badkal Mor
+Violet,Old Faridabad
+Violet,Neelam Chowk Ajronda
+Violet,Bata Chowk
+Violet,Escorts Mujesar
+Violet,Sant Surdas (Sihi)
+Violet,Raja Nahar Singh
+Pink,Majlis Park
+Pink,Azadpur
+Pink,Shalimar Bagh
+Pink,Netaji Subhash Place
+Pink,Shakurpur
+Pink,Punjabi Bagh West
+Pink,ESI – Basaidarapur
+Pink,Rajouri Garden
+Pink,Mayapuri
+Pink,Naraina Vihar
+Pink,Delhi Cantt
+Pink,Durgabai Deshmukh South Campus
+Pink,Sir M. Vishweshwaraiah Moti Bagh
+Pink,Bhikaji Cama Place
+Pink,Sarojini Nagar
+Pink,Dilli Haat – INA
+Pink,South Extension
+Pink,Lajpat Nagar
+Pink,Vinobapuri
+Pink,Ashram
+Pink,Sarai Kale Khan – Nizamuddin
+Pink,Mayur Vihar Phase-1
+Pink,Mayur Vihar Pocket-1
+Pink,Trilokpuri – Sanjay Lake
+Pink,East Vinod Nagar – Mayur Vihar-II
+Pink,Mandawali – West Vinod Nagar
+Pink,IP Extension
+Pink,Anand Vihar
+Pink,Karkarduma
+Pink,Karkarduma Court
+Pink,Krishna Nagar
+Pink,East Azad Nagar
+Pink,Welcome
+Pink,Jaffrabad
+Pink,Maujpur – Babarpur
+Pink,Gokulpuri
+Pink,Johri Enclave
+Pink,Shiv Vihar
+Pink,Yamuna Vihar
+Pink,Bhajanpura
+Pink,Khajuri Khas
+Pink,Sonia Vihar / Nanaksar
+Pink,Soorghat
+Pink,Jagatpur Village / Wazirabad
+Pink,Jharoda Majra
+Pink,Burari
+Magenta,Botanical Garden
+Magenta,Okhla Bird Sanctuary
+Magenta,Kalindi Kunj
+Magenta,Jasola Vihar Shaheen Bagh
+Magenta,Okhla Vihar
+Magenta,Jamia Millia Islamia
+Magenta,Sukhdev Vihar
+Magenta,NSIC Okhla
+Magenta,Kalkaji Mandir
+Magenta,Nehru Enclave
+Magenta,Greater Kailash
+Magenta,Chirag Delhi
+Magenta,Panchsheel Park
+Magenta,Hauz Khas
+Magenta,IIT Delhi
+Magenta,R.K. Puram
+Magenta,Munirka
+Magenta,Vasant Vihar
+Magenta,Shankar Vihar
+Magenta,Terminal 1 – IGI Airport
+Magenta,Sadar Bazaar Cantonment
+Magenta,Palam
+Magenta,Dashrath Puri
+Magenta,Dabri Mor – Janakpuri South
+Magenta,Janakpuri West
+Magenta,Krishna Park Extension
+Magenta,Deepali Chowk
+Magenta,Madhuban Chowk
+Magenta,Uttari Pitampura – Prashant Vihar
+Magenta,Haiderpur Village
+Magenta,Bhalaswa
+Magenta,Majlis Park
+Grey,Dwarka
+Grey,Nangli
+Grey,Najafgarh
+Grey,Dhansa Bus Stand
+Airport Express,New Delhi
+Airport Express,Shivaji Stadium
+Airport Express,Dhaula Kuan
+Airport Express,Delhi Aerocity
+Airport Express,Airport (T-3)
+Airport Express,Dwarka Sector 21
+Airport Express,Yashobhoomi Dwarka Sector 25

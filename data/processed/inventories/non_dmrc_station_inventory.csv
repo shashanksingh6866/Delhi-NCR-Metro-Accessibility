@@ -1,0 +1,104 @@
+network,station_name,status,coordinate_status
+Namo Bharat,Sarai Kale Khan,operational,missing_coordinates
+Namo Bharat,New Ashok Nagar,operational,osm_matched
+Namo Bharat,Anand Vihar,operational,missing_coordinates
+Namo Bharat,Sahibabad,operational,osm_matched
+Namo Bharat,Ghaziabad,operational,osm_matched
+Namo Bharat,Guldhar,operational,osm_matched
+Namo Bharat,Duhai,operational,osm_matched
+Namo Bharat,Murad Nagar,operational,osm_matched
+Namo Bharat,Modinagar South,operational,osm_matched
+Namo Bharat,Modinagar North,operational,osm_matched
+Namo Bharat,Meerut South,operational,osm_matched
+Namo Bharat,Shatabdi Nagar,operational,osm_matched
+Namo Bharat,Begumpul,operational,osm_matched
+Namo Bharat,Modipuram,operational,osm_matched
+Namo Bharat,Duhai Depot,operational,osm_matched
+Noida Metro,Alpha 1,operational,osm_matched
+Noida Metro,Delta 1,operational,osm_matched
+Noida Metro,GNIDA Office,operational,osm_matched
+Noida Metro,Knowledge Park II,operational,osm_matched
+Noida Metro,NSEZ,operational,osm_matched
+Noida Metro,Noida Sector 101,operational,osm_matched
+Noida Metro,Noida Sector 137,operational,osm_matched
+Noida Metro,Noida Sector 142,operational,osm_matched
+Noida Metro,Noida Sector 143,operational,osm_matched
+Noida Metro,Noida Sector 144,operational,osm_matched
+Noida Metro,Noida Sector 145,operational,osm_matched
+Noida Metro,Noida Sector 146,operational,osm_matched
+Noida Metro,Noida Sector 147,operational,osm_matched
+Noida Metro,Noida Sector 148,operational,osm_matched
+Noida Metro,Noida Sector 51,operational,ambiguous_source_records
+Noida Metro,Noida Sector 76,operational,osm_matched
+Noida Metro,Noida Sector 81,operational,osm_matched
+Noida Metro,Noida Sector 83,operational,osm_matched
+Noida Metro,Pari Chowk,operational,osm_matched
+Noida Metro,Rainbow Metro Station,operational,osm_matched
+Noida Metro,Depot Station,operational,osm_matched
+Noida Metro,Bodaki,proposed,osm_matched
+Noida Metro,Junpat Village,proposed,osm_matched
+Noida Metro,Noida Office,proposed,osm_matched
+Noida Metro,Noida Sector 44,proposed,osm_matched
+Noida Metro,Noida Sector 61,proposed,osm_matched
+Noida Metro,Noida Sector 70,proposed,osm_matched
+Noida Metro,Greater Noida Sector 4 Station,proposed,osm_matched
+Rapid Metro Gurugram,Belvedere Towers,operational,osm_matched
+Rapid Metro Gurugram,Cyber City,operational,osm_matched
+Rapid Metro Gurugram,DLF Phase 1,operational,osm_matched
+Rapid Metro Gurugram,DLF Phase 2,operational,osm_matched
+Rapid Metro Gurugram,Moulsari Avenue Station,operational,osm_matched
+Rapid Metro Gurugram,Phase 3 Station,operational,osm_matched
+Rapid Metro Gurugram,Sector 42-43,operational,osm_matched
+Rapid Metro Gurugram,Sector 53-54,operational,osm_matched
+Rapid Metro Gurugram,Sector 54 Chowk,operational,osm_matched
+Rapid Metro Gurugram,Sector 55–56,operational,osm_matched
+Rapid Metro Gurugram,Sikanderpur RMRG Station,operational,osm_matched
+Gurugram Metro expansion,Millennium City Centre,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 45,under_construction,missing_coordinates
+Gurugram Metro expansion,Cyber Park,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 47,under_construction,missing_coordinates
+Gurugram Metro expansion,Subhash Chowk,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 48,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 72A,under_construction,missing_coordinates
+Gurugram Metro expansion,Hero Honda Chowk,under_construction,missing_coordinates
+Gurugram Metro expansion,Udyog Vihar Phase 6,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 10,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 37,under_construction,missing_coordinates
+Gurugram Metro expansion,Basai Village,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 101 (Dwarka Expressway spur),under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 9,under_construction,missing_coordinates
+Gurugram Metro expansion,Sector 7,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Sector 4,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Sector 5,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Ashok Vihar,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Sector 3,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Bajghera Road,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Palam Vihar Extension,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Palam Vihar,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Sector 23A,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Sector 22,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Sector 21,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Udyog Vihar Phase 1,approved_tendering,missing_coordinates
+Gurugram Metro expansion,Cyber City,approved_tendering,missing_coordinates
+Meerut Metro,Meerut South,operational,osm_matched
+Meerut Metro,Partapur,operational,osm_matched
+Meerut Metro,Rithani,operational,osm_matched
+Meerut Metro,Shatabdi Nagar,operational,osm_matched
+Meerut Metro,Brahmpuri,operational,osm_matched
+Meerut Metro,Meerut Central,operational,osm_matched
+Meerut Metro,Bhaisali,operational,osm_matched
+Meerut Metro,Begumpul,operational,osm_matched
+Meerut Metro,MES Colony,operational,osm_matched
+Meerut Metro,Daurli,operational,osm_matched
+Meerut Metro,Meerut North,operational,osm_matched
+Meerut Metro,Modipuram,operational,osm_matched
+Meerut Metro,Modipuram Depot,under_construction,osm_matched
+Meerut Metro,Gandhi Ashram,proposed,osm_matched
+Meerut Metro,Shahpeer Gate,proposed,osm_matched
+Meerut Metro,Sharadhapuri Phase 2,proposed,osm_matched
+Meerut Metro,Tej Garhi,proposed,osm_matched
+Meerut Metro,Rajban Bazar,proposed,osm_matched
+Meerut Metro,Hapur Adda Chauraha,proposed,osm_matched
+Meerut Metro,Baccha Park,proposed,osm_matched
+Meerut Metro,Jagrati Vihar,proposed,osm_matched
+Meerut Metro,Meerut Cantt. Railway Station,proposed,osm_matched

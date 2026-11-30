@@ -1,0 +1,332 @@
+﻿osm_id,station_name,action,reason,canonical_station
+node/6547772109,Adarsh Nagar,retain,explicit_identity,Adarsh Nagar
+node/7018301883,A.I.I.M.S.,retain,explicit_identity,AIIMS
+node/927873494,IGI Airport,retain,explicit_identity,Airport (T-3)
+way/504034446,Akshardham,retain,explicit_identity,Akshardham
+node/2833971686,Anand Vihar (Blue Line),retain,explicit_identity,Anand Vihar
+node/6454015469,Anand Vihar (Pink Line),merge,explicit_identity,Anand Vihar
+node/7018886732,Arjan Garh,retain,explicit_identity,Arjan Garh
+node/6397652315,Arthala,retain,explicit_identity,Arthala
+node/6465991435,Ashok Park Main,retain,explicit_identity,Ashok Park Main
+node/6196100481,Ashram,retain,explicit_identity,Ashram
+node/6453992651,Azadpur (Pink Line),retain,explicit_identity,Azadpur
+node/6453992652,Azadpur (Yellow Line),merge,explicit_identity,Azadpur
+way/581226084,Badarpur,retain,explicit_identity,Badarpur Border
+node/9552724758,Badhkal Mor,retain,explicit_identity,Badkal Mor
+node/6465991453,Bahadurgarh City,retain,explicit_identity,Bahadurgarh City
+node/6539894855,Barakhambha Road,retain,explicit_identity,Barakhamba Road
+way/1038912570,Bata Chowk,retain,explicit_identity,Bata Chowk
+node/5215706782,Bhajanpura,retain,explicit_identity,Bhajanpura
+node/5215706542,Bhalaswa,retain,explicit_identity,Bhalaswa
+node/6453544486,Bhikaji Cama Place,retain,explicit_identity,Bhikaji Cama Place
+node/2833058750,Botanical Garden (Magenta Line),retain,explicit_identity,Botanical Garden
+node/6537285485,Botanical Garden (Blue Line),merge,explicit_identity,Botanical Garden
+way/1182820256,Botanical Garden,merge,explicit_identity,Botanical Garden
+node/6465991454,Brigadier Hoshiyar Singh,retain,explicit_identity,Brigadier Hoshiar Singh
+node/5215706767,Burari,retain,explicit_identity,Burari
+node/5453646586,Central Secretariat,retain,explicit_identity,Central Secretariat
+node/7018886724,Chandni Chowk,retain,explicit_identity,Chandni Chowk
+node/7018886725,Chawri Bazaar,retain,explicit_identity,Chawri Bazar
+node/7018316592,Chhatarpur,retain,explicit_identity,Chhatarpur
+node/3832323219,Chirag Delhi,retain,explicit_identity,Chirag Delhi
+node/7018316586,Civil Lines,retain,explicit_identity,Civil Lines
+node/9936590366,Dabri Mor - Janakpuri South,retain,explicit_identity,Dabri Mor – Janakpuri South
+node/2832938324,Dashrath Puri,retain,explicit_identity,Dashrath Puri
+node/5215706475,Deepali Chowk,retain,explicit_identity,Deepali Chowk
+node/554257763,Delhi Aerocity,retain,explicit_identity,Delhi Aerocity
+node/6458165644,Delhi Cantt,retain,explicit_identity,Delhi Cantt
+node/7282286733,Delhi Gate,retain,explicit_identity,Delhi Gate
+node/2579042823,Dhansa Bus Stand,retain,explicit_identity,Dhansa Bus Stand
+node/927873513,Dhaula Kuan,retain,explicit_identity,Dhaula Kuan
+node/6453544487,Dilli Haat - INA (Pink Line),retain,explicit_identity,Dilli Haat – INA
+node/6453992653,Dilli Haat - INA (Yellow Line),merge,explicit_identity,Dilli Haat – INA
+way/701576004,Dilshad Garden,retain,explicit_identity,Dilshad Garden
+way/662484598,Durgabai Deshmukh South Campus,retain,explicit_identity,Durgabai Deshmukh South Campus
+node/6541854254,Dwarka - Kakrola (Grey Line),retain,explicit_identity,Dwarka
+node/6541854255,Dwarka - Kakrola (Blue Line),merge,explicit_identity,Dwarka
+node/6541854253,Dwarka Mor,retain,explicit_identity,Dwarka Mor
+node/6539894859,Dwarka Sector 10,retain,explicit_identity,Dwarka Sector 10
+node/5737168025,Dwarka Sector 11,retain,explicit_identity,Dwarka Sector 11
+node/6539894848,Dwarka Sector 12,retain,explicit_identity,Dwarka Sector 12
+node/6541854257,Dwarka Sector 13,retain,explicit_identity,Dwarka Sector 13
+node/6541854256,Dwarka Sector 14,retain,explicit_identity,Dwarka Sector 14
+node/6539894862,Dwarka Sector 21,retain,explicit_identity,Dwarka Sector 21
+node/6539894861,Dwarka Sector 8,retain,explicit_identity,Dwarka Sector 8
+node/6539894860,Dwarka Sector 9,retain,explicit_identity,Dwarka Sector 9
+node/6049373297,East Azad Nagar,retain,explicit_identity,East Azad Nagar
+node/4676900933,East Vinod Nagar - Mayur Vihar - II,retain,explicit_identity,East Vinod Nagar – Mayur Vihar-II
+way/1038805019,Escorts Mujesar,retain,explicit_identity,Escorts Mujesar
+node/6458202845,ESI - Basaidarapur,retain,explicit_identity,ESI – Basaidarapur
+node/6465991449,Ghevra,retain,explicit_identity,Ghevra Metro Station
+node/7018886731,Ghitorni,retain,explicit_identity,Ghitorni
+node/6049373293,Gokulpuri,retain,explicit_identity,Gokulpuri
+node/6537268384,Noida Golf Course,retain,explicit_identity,Golf Course
+node/9597709830,Govind Puri,retain,explicit_identity,Govind Puri
+node/2833058716,Greater Kailash,retain,explicit_identity,Greater Kailash
+node/7018316585,Green Park,retain,explicit_identity,Green Park
+node/7018301879,Guru Dronacharya,retain,explicit_identity,Guru Dronacharya
+node/913485885,GTB Nagar,retain,explicit_identity,Guru Tegh Bahadur Nagar
+node/5397665618,Haiderpur Badli Mor,retain,explicit_identity,Haiderpur Badli Mor
+node/5215706476,Haiderpur Village,retain,explicit_identity,Haiderpur Village
+node/9597709831,Harkesh Nagar Okhla,retain,explicit_identity,Harkesh Nagar Okhla
+node/2832938172,Hauz Khas (Magenta Line),retain,explicit_identity,Hauz Khas
+node/554257787,Hauz Khas (Yellow Line),merge,explicit_identity,Hauz Khas
+node/4951104873,Hindon River,retain,explicit_identity,Hindon River
+node/7018301882,IFFCO Chowk,retain,explicit_identity,IFFCO Chowk
+node/6485904396,IIT Delhi,retain,explicit_identity,IIT Delhi
+node/6465991434,Inderlok (Green Line),retain,explicit_identity,Inderlok
+node/663761428,Inderlok (Red Line),merge,explicit_identity,Inderlok
+node/6537193575,Indraprastha,retain,explicit_identity,Indraprastha
+node/4676900918,IP Extension,retain,explicit_identity,IP Extension
+node/9584236508,ITO,retain,explicit_identity,ITO
+node/6049373295,Jaffrabad,retain,explicit_identity,Jaffrabad
+node/5215706768,Jagatpur - Wazirabad,retain,explicit_identity,Jagatpur Village / Wazirabad
+node/6547772110,Jahangirpuri,retain,explicit_identity,Jahangirpuri
+way/360264006,Jama Masjid,retain,explicit_identity,Jama Masjid
+node/3284155408,Jamia Millia Islamia,retain,explicit_identity,Jamia Millia Islamia
+node/6548798518,Janakpuri East,retain,explicit_identity,Janakpuri East
+node/2832938329,Janakpuri West,retain,explicit_identity,Janakpuri West
+node/6541854249,Janakpuri West,merge,explicit_identity,Janakpuri West
+node/9584236505,Jangpura,retain,explicit_identity,Jangpura
+node/9584236507,Janpath,retain,explicit_identity,Janpath
+way/840200539,Jasola Apollo,retain,explicit_identity,Jasola Apollo
+node/2833058723,Jasola Vihar Shaheen Bagh,retain,explicit_identity,Jasola Vihar Shaheen Bagh
+node/9584236506,Jawaharlal Nehru Stadium,retain,explicit_identity,Jawaharlal Nehru Stadium
+node/6539894849,Jhandewalan,retain,explicit_identity,Jhandewalan
+node/13628489720,Jharoda Majra,retain,explicit_identity,Jharoda Majra
+node/663759851,Jhilmil,retain,explicit_identity,Jhilmil
+node/6049373292,Johri Enclave,retain,explicit_identity,Johri Enclave
+node/7018886729,Jor Bagh,retain,explicit_identity,Jor Bagh
+node/7267374895,Kailash Colony,retain,explicit_identity,Kailash Colony
+node/2833058718,Kalindi Kunj,retain,explicit_identity,Kalindi Kunj
+node/2833058719,Kalkaji Mandir,retain,explicit_identity,Kalkaji Mandir
+node/927873510,Kalkaji Mandir,merge,explicit_identity,Kalkaji Mandir
+node/663761505,Kanhaiya Nagar,retain,explicit_identity,Kanhaiya Nagar
+node/2833971689,Karkarduma (Pink Line),retain,explicit_identity,Karkarduma
+node/6458130120,Karkarduma (Blue Line),merge,explicit_identity,Karkarduma
+node/4676900919,Karkarduma Court,retain,explicit_identity,Karkarduma Court
+node/345234441,Karol Bagh,retain,explicit_identity,Karol Bagh
+node/268381477,Kashmere Gate,retain,explicit_identity,Kashmere Gate
+node/10314380323,Kaushambi,retain,explicit_identity,Kaushambi
+node/663762151,Keshav Puram,retain,explicit_identity,Keshav Puram
+node/5215706769,Khajuri Khas,retain,explicit_identity,Khajuri Khas
+node/7282286731,Khan Market,retain,explicit_identity,Khan Market
+node/1824659702,Kirti Nagar (Green Line),retain,explicit_identity,Kirti Nagar
+node/347676531,Kirti Nagar (Blue Line),merge,explicit_identity,Kirti Nagar
+node/311963955,Kohat Enclave,retain,explicit_identity,Kohat Enclave
+node/6049373298,Krishna Nagar,retain,explicit_identity,Krishna Nagar
+node/12149316873,Krishna Park Extension,retain,explicit_identity,Krishna Park Extension
+node/6453544488,Lajpat Nagar (Pink Line),retain,explicit_identity,Lajpat Nagar
+node/6453992654,Lajpat Nagar (Violet Line),merge,explicit_identity,Lajpat Nagar
+node/7282286730,Lal Quila,retain,explicit_identity,Lal Quila
+node/9415047898,Laxmi Nagar,retain,explicit_identity,Laxmi Nagar
+node/7018886728,Lok Kalyan Marg,retain,explicit_identity,Lok Kalyan Marg
+node/5215706520,Madhuban Chowk,retain,explicit_identity,Madhuban Chowk (Pitampura)
+node/663765153,Madhuban Chowk,merge,explicit_identity,Madhuban Chowk (Pitampura)
+node/6465991438,Madipur,retain,explicit_identity,Madipur
+node/6465991443,Surajmal Stadium,retain,explicit_identity,Maharaja Surajmal Stadium
+node/6196100475,Majlis Park,retain,explicit_identity,Majlis Park
+node/6397652320,Rajendra Nagar,retain,explicit_identity,Major Mohit Sharma Rajendra Nagar
+node/7018316591,Malviya Nagar,retain,explicit_identity,Malviya Nagar
+node/4676901224,Mandawali - West Vinod Nagar,retain,explicit_identity,Mandawali – West Vinod Nagar
+node/6539894856,Mandi House,retain,explicit_identity,Mandi House
+node/9920295123,Mandi House,merge,explicit_identity,Mandi House
+node/10922685709,Mansarovar Park,retain,explicit_identity,Mansarovar Park
+node/6049373294,Maujpur-Babarpur,retain,explicit_identity,Maujpur – Babarpur
+node/6453544492,Mayapuri,retain,explicit_identity,Mayapuri
+way/696181173,Mayur Vihar Extension,retain,explicit_identity,Mayur Vihar Extension
+node/6196100478,Mayur Vihar - I (Pink Line),retain,explicit_identity,Mayur Vihar Phase-1
+node/6539745133,Mayur Vihar - I (Blue Line),merge,explicit_identity,Mayur Vihar Phase-1
+way/351058951,Mewala Maharajpur,retain,explicit_identity,Mewala Maharajpur
+node/7018301881,M G Road,retain,explicit_identity,MG Road
+node/7018316590,Millennium City Centre Gurugram,retain,explicit_identity,Millennium City Centre Gurugram
+node/7018301880,Model Town,retain,explicit_identity,Model Town
+node/13860634717,Mohan Estate,retain,explicit_identity,Mohan Estate
+node/6397652318,Mohan Nagar,retain,explicit_identity,Mohan Nagar
+node/9584236504,Moolchand,retain,explicit_identity,Moolchand
+node/347676947,Moti Nagar,retain,explicit_identity,Moti Nagar
+node/6465991447,Mundka,retain,explicit_identity,Mundka
+node/6465991448,Mundka Industrial Area,retain,explicit_identity,Mundka Industrial Area
+node/2832938185,Munirka,retain,explicit_identity,Munirka
+node/9172459622,Najafgarh,retain,explicit_identity,Najafgarh
+node/7039532905,Nangli,retain,explicit_identity,Nangli
+node/6465991444,Nangloi,retain,explicit_identity,Nangloi
+node/6465991445,Nangloi Railway Station,retain,explicit_identity,Nangloi Railway Station
+node/6458202844,Naraina Vihar,retain,explicit_identity,Naraina Vihar
+node/6541854252,Nawada,retain,explicit_identity,Nawada
+way/1038912569,Neelam Chowk Ajronda,retain,explicit_identity,Neelam Chowk Ajronda
+node/5795235047,Nehru Enclave,retain,explicit_identity,Nehru Enclave
+node/7267374894,Nehru Place,retain,explicit_identity,Nehru Place
+node/6453992650,Netaji Subhash Place (Pink Line),retain,explicit_identity,Netaji Subhash Place
+node/663762964,Netaji Subhash Place (Red Line),merge,explicit_identity,Netaji Subhash Place
+node/6537196022,New Ashok Nagar,retain,explicit_identity,New Ashok Nagar
+node/554257841,New Delhi,retain,explicit_identity,New Delhi
+node/938409545,New Delhi Airport Express Terminal,merge,explicit_identity,New Delhi
+way/1041873112,N.H.P.C. Chowk,retain,explicit_identity,NHPC Chowk
+node/10314380321,Nirman Vihar,retain,explicit_identity,Nirman Vihar
+node/6537260850,Noida City Centre,retain,explicit_identity,Noida City Centre
+node/6539894868,Noida Electronic City,retain,explicit_identity,Noida Electronic City
+node/6537285488,Noida Sector 15,retain,explicit_identity,Noida Sector 15
+node/6537285487,Noida Sector 16,retain,explicit_identity,Noida Sector 16
+node/6537285486,Noida Sector 18,retain,explicit_identity,Noida Sector 18
+node/6539894867,Noida Sector 34,retain,explicit_identity,Noida Sector 34
+node/6539894866,Noida Sector 52,retain,explicit_identity,Noida Sector 52
+way/1466516018,Noida Sector 52,merge,explicit_identity,Noida Sector 52
+node/6539894864,Noida Sector 59,retain,explicit_identity,Noida Sector 59
+node/6539894865,Noida Sector 61,retain,explicit_identity,Noida Sector 61
+node/6539894863,Noida Sector 62,retain,explicit_identity,Noida Sector 62
+way/659283553,Okhla NSIC,retain,explicit_identity,NSIC Okhla
+node/2833058715,Okhla Bird Sanctuary,retain,explicit_identity,Okhla Bird Sanctuary
+way/1182821655,Okhla Bird Sanctuary,merge,explicit_identity,Okhla Bird Sanctuary
+node/2833058720,Okhla Vihar,retain,explicit_identity,Okhla Vihar
+way/1038927460,Old Faridabad,retain,explicit_identity,Old Faridabad
+node/2832938323,Palam,retain,explicit_identity,Palam
+node/2833058721,Panchsheel Park,retain,explicit_identity,Panchsheel Park
+node/6465991452,Pandit Shree Ram Sharma,retain,explicit_identity,Pandit Shree Ram Sharma
+node/6465991439,Paschim Vihar East,retain,explicit_identity,Paschim Vihar East
+node/9066465094,Paschim Vihar West,retain,explicit_identity,Paschim Vihar West
+node/7018886726,Patel Chowk,retain,explicit_identity,Patel Chowk
+way/351418783,Patel Chowk,merge,explicit_identity,Patel Chowk
+node/268217229,Patel Nagar,retain,explicit_identity,Patel Nagar
+node/6465991441,Peera Garhi,retain,explicit_identity,Peera Garhi
+node/268381457,Pratap Nagar,retain,explicit_identity,Pratap Nagar
+node/9415047899,Preet Vihar,retain,explicit_identity,Preet Vihar
+node/268381463,Pul Bangash,retain,explicit_identity,Pul Bangash
+node/6465991436,Punjabi Bagh,retain,explicit_identity,Punjabi Bagh
+node/6458202843,Punjabi Bagh West,retain,explicit_identity,Punjabi Bagh West
+node/7018886730,Qutab Minar,retain,explicit_identity,Qutab Minar
+node/9565595809,Raja Nahar Singh,retain,explicit_identity,Raja Nahar Singh
+node/6397652321,Raj Bagh,retain,explicit_identity,Raj Bagh
+node/6465991446,Rajdhani Park,retain,explicit_identity,Rajdhani Park
+node/5781445033,Rajendra Place,retain,explicit_identity,Rajendra Place
+node/6539894851,Rajiv Chowk,retain,explicit_identity,Rajiv Chowk
+node/8018558072,Rajiv Chowk,merge,explicit_identity,Rajiv Chowk
+node/6453992648,Rajouri Garden (Pink Line),retain,explicit_identity,Rajouri Garden
+node/6453992649,Rajouri Garden (Blue Line),merge,explicit_identity,Rajouri Garden
+node/6539894850,Ramakrishna Ashram Marg,retain,explicit_identity,Ramakrishna Ashram Marg
+node/249823635,Ramesh Nagar,retain,explicit_identity,Ramesh Nagar
+node/268381455,Rithala,retain,explicit_identity,Rithala
+node/2833058722,R. K. Puram,retain,explicit_identity,R.K. Puram
+node/663766390,Rohini East,retain,explicit_identity,Rohini East
+node/2837147020,"Rohini Sector 18, 19",retain,explicit_identity,"Rohini Sector 18, 19"
+node/1988598418,Rohini West,retain,explicit_identity,Rohini West
+node/2832938307,Sadar Bazar Cantonment,retain,explicit_identity,Sadar Bazaar Cantonment
+node/6179179025,Saket,retain,explicit_identity,Saket
+node/2837147019,Samaypur Badli,retain,explicit_identity,Samaypur Badli
+way/1038805020,Sant Surdas (Sihi),retain,explicit_identity,Sant Surdas (Sihi)
+way/702118116,Sarai Metro Station,retain,explicit_identity,Sarai
+node/6196100480,Sarai Kale Khan - Nizamuddin,retain,explicit_identity,Sarai Kale Khan – Nizamuddin
+way/698298769,Sarita Vihar,retain,explicit_identity,Sarita Vihar
+node/6458202842,Sarojini Nagar,retain,explicit_identity,Sarojini Nagar
+node/1824659742,Satguru Ramsingh Marg,retain,explicit_identity,Satguru Ram Singh Marg
+way/1038927458,Sector 28,retain,explicit_identity,Sector 28
+node/663758609,Seelampur,retain,explicit_identity,Seelampur
+node/7018886727,Seva Teerth,retain,explicit_identity,Seva Teerth
+node/347676595,Shadipur,retain,explicit_identity,Shadipur
+node/663758998,Shahdara,retain,explicit_identity,Shahdara
+node/6397652316,Shaheed Nagar,retain,explicit_identity,Shaheed Nagar
+node/9144051094,Shaheed Sthal,retain,explicit_identity,Shaheed Sthal (New Bus Adda)
+way/1234027259,Shaheed Sthal (New Bus Adda),merge,explicit_identity,Shaheed Sthal (New Bus Adda)
+node/6458202841,Shakurpur,retain,explicit_identity,Shakurpur
+node/13821961795,Shalimar Bagh Metro Station,retain,explicit_identity,Shalimar Bagh
+node/6458202840,Shalimar Bagh,merge,explicit_identity,Shalimar Bagh
+node/2832938301,Shankar Vihar,retain,explicit_identity,Shankar Vihar
+node/663761411,Shastri Nagar,retain,explicit_identity,Shastri Nagar
+node/663755930,Shastri Park,retain,explicit_identity,Shastri Park
+node/6465991437,Shivaji Park,retain,explicit_identity,Shivaji Park
+node/554257833,Shivaji Stadium,retain,explicit_identity,Shivaji Stadium
+node/6049373291,Shiv Vihar,retain,explicit_identity,Shiv Vihar
+node/6196100479,Shree Ram Mandir Mayur Vihar,retain,explicit_identity,Shree Ram Mandir Mayur Vihar
+node/6397652319,Shyam Park,retain,explicit_identity,Shyam Park
+node/535297593,Sikanderpur,retain,explicit_identity,Sikanderpur
+node/6453544485,Sir M. Vishweshwaraiah Moti Bagh,retain,explicit_identity,Sir M. Vishweshwaraiah Moti Bagh
+node/13628489714,Nanaksar - Sonia Vihar,retain,explicit_identity,Sonia Vihar / Nanaksar
+node/5215706793,Soorghat,retain,explicit_identity,Soorghat
+node/6453544489,South Extension,retain,explicit_identity,South Extension
+node/6548798520,Subhash Nagar,retain,explicit_identity,Subhash Nagar
+node/2832938187,Sukhdev Vihar,retain,explicit_identity,Sukhdev Vihar
+node/7018711118,Sultanpur,retain,explicit_identity,Sultanpur
+node/6539894857,Supreme Court,retain,explicit_identity,Supreme Court
+node/6548798521,Tagore Garden,retain,explicit_identity,Tagore Garden
+node/2833058753,Terminal 1 IGI Airport,retain,explicit_identity,Terminal 1 – IGI Airport
+node/6465991451,Tikri Border,retain,explicit_identity,Tikri Border
+node/6465991450,Tikri Kalan,retain,explicit_identity,Tikri Kalan
+node/6548798519,Tilak Nagar,retain,explicit_identity,Tilak Nagar
+node/561316983,Tis Hazari,retain,explicit_identity,Tis Hazari
+node/2833531907,Trilokpuri Sanjay Lake,retain,explicit_identity,Trilokpuri – Sanjay Lake
+way/662332955,Tughlakabad,retain,explicit_identity,Tughlakabad
+node/6465991442,Udyog Nagar,retain,explicit_identity,Udyog Nagar
+node/6541854250,Uttam Nagar East,retain,explicit_identity,Uttam Nagar East
+node/6541854251,Uttam Nagar West,retain,explicit_identity,Uttam Nagar West
+node/5215706525,North Pitampura - Prashant Vihar,retain,explicit_identity,Uttari Pitampura – Prashant Vihar
+node/10314380322,Vaishali,retain,explicit_identity,Vaishali
+node/2832938196,Vasant Vihar,retain,explicit_identity,Vasant Vihar
+node/7018316587,Vidhan Sabha,retain,explicit_identity,Vidhan Sabha
+node/6196100477,Vinobapuri,retain,explicit_identity,Vinobapuri
+node/7018316588,Vishwa Vidyalaya,retain,explicit_identity,Vishwavidyalaya
+node/6049373296,Welcome (Pink Line),retain,explicit_identity,Welcome
+node/663758748,Welcome (Red Line),merge,explicit_identity,Welcome
+node/6537193576,Yamuna Bank,retain,explicit_identity,Yamuna Bank
+node/5215706770,Yamuna Vihar,retain,explicit_identity,Yamuna Vihar
+node/11203142798,Yashobhoomi Dwarka Sector 25,retain,explicit_identity,Yashobhoomi Dwarka Sector 25
+node/5215706930,Aerocity,link_future,report_interchange,Delhi Aerocity
+node/5215706721,Ajmal Khan Park,retain,under_construction,Ajmal Khan Park
+node/5215706466,Ambedkar Nagar,retain,under_construction,Ambedkar Nagar
+node/5215706361,Anaj Mandi,retain,approved_tendering,Anaj Mandi
+node/5215707036,Anandamayee Marg,retain,under_construction,Anandamayee Marg
+node/5215706350,Andrews Ganj,retain,under_construction,Andrews Ganj
+node/5215706478,Ashok Vihar,retain,under_construction,Ashok Vihar
+node/5215706557,Azadpur,link_future,report_interchange,Azadpur
+node/5215706369,Barwala,retain,approved_tendering,Barwala
+node/5215706365,Bawana,retain,approved_tendering,Bawana
+node/5215706367,Bawana Ind. Area-I,retain,approved_tendering,Bawana Ind. Area-I
+node/5215706366,Bawana Ind. Area-II,retain,approved_tendering,Bawana Ind. Area-II
+node/5215706364,Bawana J.J. Colony,retain,approved_tendering,Bawana J.J. Colony
+node/5215706132,Chirag Delhi,link_future,report_interchange,Chirag Delhi
+node/5215706619,Daya Basti,retain,under_construction,Daya Basti
+node/5215706753,Delhi Gate,link_future,report_interchange,Delhi Gate
+node/5215706479,Derawal Nagar,retain,under_construction,Derawal Nagar
+node/5215706146,District Court,retain,under_construction,District Court
+node/5215706462,Domestic Airport,merge,confirmed_existing_identity,Terminal 1 – IGI Airport
+node/5215705837,Dwarka Sector-28,exclude,user_confirmed_exclusion,
+node/5215706577,Ghanta Ghar/Sabji Manti,retain,under_construction,Ghanta Ghar/Sabji Manti
+node/5215706221,Ghaziabad,retain,proposed,Ghaziabad
+node/5215706124,Greater Kailash,link_future,report_interchange,Greater Kailash
+node/5215706727,Inderlok,link_future,report_interchange,Inderlok
+node/5215706761,Indra Gandhi Stadium,retain,approved_tendering,Indira Gandhi Stadium
+node/5215706468,Keshavpur,retain,under_construction,Keshavpur
+node/5215706121,Kirti Nagar,merge,confirmed_existing_identity,Kirti Nagar
+node/5215706749,LNJP Hospital,retain,approved_tendering,LNJP Hospital
+node/5215706351,Lajpat Nagar,link_future,report_interchange,Lajpat Nagar
+node/5215706163,Loni Border,retain,proposed,Loni Border
+node/5215706939,Mahipalpur,retain,under_construction,Mahipalpur
+node/5215706472,Mangolpuri,retain,under_construction,Mangolpuri
+node/5215706962,Mashoodpur,retain,under_construction,Mashoodpur
+node/5215706469,Meerabagh,retain,under_construction,Meerabagh
+node/5215706738,Nabi Karim,retain,under_construction,Nabi Karim
+node/5215706376,Narela,retain,approved_tendering,Narela
+node/5215706722,New Delhi,link_future,report_interchange,New Delhi
+node/5215706362,New Sanoth Colony,retain,approved_tendering,New Sanoth Colony
+node/5215706470,Paschim Vihar,retain,under_construction,Paschim Vihar
+node/5215706471,Peeragarhi Chowk,link_future,report_interchange,Peera Garhi
+node/5215706590,Pul Bangash,link_future,report_interchange,Pul Bangash
+node/5215706474,Pushpanjali,retain,under_construction,Pushpanjali
+node/5215706368,Puth Khurd,retain,approved_tendering,Puth Khurd
+node/5215706618,R K Ashram Marg,link_future,report_interchange,Ramakrishna Ashram Marg
+node/5215706569,Rajpura,retain,under_construction,Rajpura
+node/5215706480,Sadar Bazar,retain,under_construction,Sadar Bazar
+node/5215706122,Saket D Block,exclude,user_confirmed_exclusion,
+node/5215706162,Saket G Block,retain,under_construction,Saket G Block
+node/5215706363,Sanoth,retain,approved_tendering,Sanoth
+node/5215706620,Sarai Rohilla,retain,under_construction,Sarai Rohilla
+node/5215706375,Sector-25 Rohini,retain,approved_tendering,Sector-25 Rohini
+node/5215706374,Sector-26 Rohini,retain,approved_tendering,Sector-26 Rohini
+node/5215706373,Sector-31 Rohini,retain,approved_tendering,Sector-31 Rohini
+node/5215706372,Sector-32 Rohini,retain,approved_tendering,Sector-32 Rohini
+node/5215706371,Sector-36 Rohini,retain,approved_tendering,Sector-36 Rohini
+node/5215706370,Sector-37 Rohini,retain,approved_tendering,Sector-37 Rohini
+node/5215706135,Sheikh Sarai,exclude,user_confirmed_exclusion,
+node/5215707001,Tigri,retain,under_construction,Tigri
+node/5215707045,Tughlakabad Railway Colony,retain,under_construction,Tughlakabad Railway Colony
+node/5215706463,Vasantkunj Sector D,retain,under_construction,Vasantkunj Sector D
+node/5215706473,West Enclave,retain,under_construction,West Enclave

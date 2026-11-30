@@ -1,0 +1,46 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archived datasets
+data/archive/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Local visualization previews
+dashboard/coverage_preview.html
+
+# Test coverage reports
+.coverage
+htmlcov/

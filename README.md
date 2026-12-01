@@ -145,3 +145,44 @@ https://www.geoboundaries.org/
 - Automated infrastructure status updates.
 - Historical accessibility comparison.
 - Multimodal public transportation integration.
+
+## End-to-End Pipeline Execution
+
+The project provides a centralized pipeline orchestrator that executes all seven data processing stages sequentially.
+
+```bash
+python src/pipeline.py
+```
+
+The pipeline performs:
+
+1. Delhi administrative boundary extraction.
+2. OpenStreetMap data ingestion.
+3. Data validation and classification.
+4. Non-DMRC station verification.
+5. DMRC station reconciliation.
+6. Station coordinate verification and integration.
+7. Spatial buffer generation and boundary clipping.
+
+The orchestrator reuses cached raw data, reports execution time for each stage, and terminates immediately if any stage fails.
+
+### Execution Benchmark
+
+| Metric | Result |
+|---|---:|
+| Pipeline stages completed | 7/7 |
+| Total execution time | 20.42 seconds |
+| Final station records | 392 |
+| Unresolved coordinates | 0 |
+| Case 1 coverage buffers | 229 |
+| Case 2 coverage buffers | 235 |
+
+Execution time was measured locally using the cached dataset and may vary across environments.
+
+### Launch Dashboard
+
+After successful pipeline execution, launch the interactive dashboard:
+
+```bash
+streamlit run dashboard/app.py
+```

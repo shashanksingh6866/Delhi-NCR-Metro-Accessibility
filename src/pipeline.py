@@ -17,6 +17,7 @@ PIPELINE_STAGES = [
     ("DMRC station reconciliation", "dmrc_verification.py"),
     ("Coordinate verification", "coordinate_verification.py"),
     ("Spatial processing", "spatial_processing.py"),
+    ("Route processing", "route_processing.py"),
 ]
 
 

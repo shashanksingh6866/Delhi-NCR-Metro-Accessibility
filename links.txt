@@ -1,0 +1,28 @@
+Command: (.venv) PS C:\Users\shash\Downloads\NITT_projects\Geo_metro> streamlit run dashboard/app.py
+
+Output: You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8502
+  Network URL: http://192.168.1.104:8502
+  External URL: http://106.51.208.109:8502
+
+
+
+Streamlit link : https://delhi-ncr-metro-accessibility.streamlit.app/
+
+
+
+Commit status
+Successful
+
+Commit ID
+9f7cf37
+
+Branch
+main
+
+Files committed
+36
+
+Lines inserted
+14,441

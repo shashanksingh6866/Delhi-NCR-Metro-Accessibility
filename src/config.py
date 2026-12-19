@@ -32,6 +32,7 @@ RAW_CORRIDORS_DIR = RAW_DIR / "corridors"
 # Reference directories
 REFERENCE_STATIONS_DIR = REFERENCE_DIR / "stations"
 REFERENCE_COORDINATES_DIR = REFERENCE_DIR / "coordinates"
+REFERENCE_CORRIDORS_DIR = REFERENCE_DIR / "corridors"
 
 # Processed directories
 PROCESSED_BOUNDARIES_DIR = PROCESSED_DIR / "boundaries"
@@ -46,6 +47,10 @@ AUDIT_COORDINATES_DIR = AUDIT_DIR / "coordinates"
 # Final directories
 FINAL_STATIONS_DIR = FINAL_DIR / "stations"
 FINAL_COVERAGE_DIR = FINAL_DIR / "coverage"
+FINAL_CORRIDORS_DIR = FINAL_DIR / "corridors"
+ROUTE_SEQUENCE_FILE = REFERENCE_CORRIDORS_DIR / "route_station_sequence.csv"
+ROUTE_CONNECTIONS_FILE = FINAL_CORRIDORS_DIR / "metro_route_connections.geojson"
+ROUTE_DASHES = {"operational": "solid", "under_construction": "dash", "approved_tendering": "dashdot", "proposed": "dot"}
 
 # Archive directories
 ARCHIVE_COVERAGE_DIR = ARCHIVE_DIR / "coverage"
@@ -273,6 +278,7 @@ DATA_DIRECTORIES = (
     RAW_CORRIDORS_DIR,
     REFERENCE_STATIONS_DIR,
     REFERENCE_COORDINATES_DIR,
+    REFERENCE_CORRIDORS_DIR,
     PROCESSED_BOUNDARIES_DIR,
     PROCESSED_STATIONS_DIR,
     PROCESSED_INVENTORIES_DIR,
@@ -281,6 +287,7 @@ DATA_DIRECTORIES = (
     AUDIT_COORDINATES_DIR,
     FINAL_STATIONS_DIR,
     FINAL_COVERAGE_DIR,
+    FINAL_CORRIDORS_DIR,
     ARCHIVE_COVERAGE_DIR,
 )
 
@@ -316,6 +323,7 @@ def validate_configuration():
         "Coordinate audit": COORDINATE_AUDIT_FILE,
         "Unresolved stations": UNRESOLVED_STATIONS_FILE,
         "Verified stations": VERIFIED_STATIONS_FILE,
+        "Route sequence": ROUTE_SEQUENCE_FILE,
     }
 
     missing = []
@@ -348,6 +356,7 @@ def validate_configuration():
     for path in (
         COVERAGE_CASE_1_FILE,
         COVERAGE_CASE_2_FILE,
+        ROUTE_CONNECTIONS_FILE,
     ):
         status = "EXISTS" if path.is_file() else "PENDING"
         print(f"[{status}] {path.name}")

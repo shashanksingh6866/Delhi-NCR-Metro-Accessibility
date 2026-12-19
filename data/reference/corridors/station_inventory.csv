@@ -1,0 +1,393 @@
+﻿station_name,network,lines,status,latitude,longitude,future_infrastructure,verification_status
+Anaj Mandi,Delhi Metro,,approved_tendering,28.8364317,77.0948546,,provisional_corridor_assignment
+Barwala,Delhi Metro,,approved_tendering,28.7607161,77.0589827,,provisional_corridor_assignment
+Bawana,Delhi Metro,,approved_tendering,28.7955226,77.0421371,,provisional_corridor_assignment
+Bawana Ind. Area-I,Delhi Metro,,approved_tendering,28.7787097,77.0494641,,provisional_corridor_assignment
+Bawana Ind. Area-II,Delhi Metro,,approved_tendering,28.7857695,77.0413755,,provisional_corridor_assignment
+Bawana J.J. Colony,Delhi Metro,,approved_tendering,28.8043048,77.0469076,,provisional_corridor_assignment
+Indira Gandhi Stadium,Delhi Metro,,approved_tendering,28.6316109,77.2468303,,provisional_corridor_assignment
+LNJP Hospital,Delhi Metro,,approved_tendering,28.6401397,77.2350485,,provisional_corridor_assignment
+Narela,Delhi Metro,,approved_tendering,28.8529685,77.0977876,,provisional_corridor_assignment
+New Sanoth Colony,Delhi Metro,,approved_tendering,28.8285418,77.0730443,,provisional_corridor_assignment
+Puth Khurd,Delhi Metro,,approved_tendering,28.7737756,77.0557655,,provisional_corridor_assignment
+Sanoth,Delhi Metro,,approved_tendering,28.8183675,77.0621814,,provisional_corridor_assignment
+Sector-25 Rohini,Delhi Metro,,approved_tendering,28.7273157,77.0981584,,provisional_corridor_assignment
+Sector-26 Rohini,Delhi Metro,,approved_tendering,28.7328492,77.090112,,provisional_corridor_assignment
+Sector-31 Rohini,Delhi Metro,,approved_tendering,28.7393808,77.0799866,,provisional_corridor_assignment
+Sector-32 Rohini,Delhi Metro,,approved_tendering,28.743238,77.0708249,,provisional_corridor_assignment
+Sector-36 Rohini,Delhi Metro,,approved_tendering,28.7478945,77.0617356,,provisional_corridor_assignment
+Sector-37 Rohini,Delhi Metro,,approved_tendering,28.7548507,77.0560234,,provisional_corridor_assignment
+AIIMS,Delhi Metro,Yellow,operational,28.5668602,77.2078058,,report_matched
+Adarsh Nagar,Delhi Metro,Yellow,operational,28.7165805,77.1704223,,report_matched
+Airport (T-3),Delhi Metro,Airport Express,operational,28.5564626,77.0866995,,report_matched
+Akshardham,Delhi Metro,Blue,operational,28.617933,77.279424,,report_matched
+Anand Vihar,Delhi Metro,Blue;Pink,operational,28.6468336,77.3158749,,report_matched
+Arjan Garh,Delhi Metro,Yellow,operational,28.4807352,77.1257622,,report_matched
+Arthala,Delhi Metro,Red,operational,28.676999,77.3918919,,report_matched
+Ashok Park Main,Delhi Metro,Green,operational,28.6716045,77.155291,,report_matched
+Ashram,Delhi Metro,Pink,operational,28.5724231,77.2585979,,report_matched
+Azadpur,Delhi Metro,Yellow;Pink,operational,28.7057821,77.1819488,;Azadpur:node/5215706557,report_matched
+Badarpur Border,Delhi Metro,Violet,operational,28.4932579,77.3030303,,report_matched
+Badkal Mor,Delhi Metro,Violet,operational,28.4227134,77.3103481,,report_matched
+Bahadurgarh City,Delhi Metro,Green,operational,28.6907783,76.9354807,,report_matched
+Barakhamba Road,Delhi Metro,Blue,operational,28.6297676,77.2250046,,report_matched
+Bata Chowk,Delhi Metro,Violet,operational,28.3859508,77.3134372,,report_matched
+Bhajanpura,Delhi Metro,Pink,operational,28.7035987,77.2626474,,report_matched
+Bhalaswa,Delhi Metro,Magenta,operational,28.7369574,77.168087,,report_matched
+Bhikaji Cama Place,Delhi Metro,Pink,operational,28.5702618,77.1878709,,report_matched
+Botanical Garden,Delhi Metro,Blue;Magenta,operational,28.5639051,77.3338373,,report_matched
+Brigadier Hoshiar Singh,Delhi Metro,Green,operational,28.6974603,76.9192027,,report_matched
+Burari,Delhi Metro,Pink,operational,28.7298286,77.1995697,,report_matched
+Central Secretariat,Delhi Metro,Yellow;Violet,operational,28.6158794,77.2122822,,report_matched
+Chandni Chowk,Delhi Metro,Yellow,operational,28.6584227,77.2303375,,report_matched
+Chawri Bazar,Delhi Metro,Yellow,operational,28.6492649,77.2265153,,report_matched
+Chhatarpur,Delhi Metro,Yellow,operational,28.5067242,77.1750019,,report_matched
+Chirag Delhi,Delhi Metro,Magenta,operational,28.5411108,77.2303164,;Chirag Delhi:node/5215706132,report_matched
+Civil Lines,Delhi Metro,Yellow,operational,28.6768508,77.2250299,,report_matched
+Dabri Mor – Janakpuri South,Delhi Metro,Magenta,operational,28.61572,77.0851893,,report_matched
+Dashrath Puri,Delhi Metro,Magenta,operational,28.60185,77.0823751,,report_matched
+Deepali Chowk,Delhi Metro,Magenta,operational,28.6981,77.1182795,,report_matched
+Delhi Aerocity,Delhi Metro,Airport Express,operational,28.5487786,77.1207949,;Aerocity:node/5215706930,report_matched
+Delhi Cantt,Delhi Metro,Pink,operational,28.6086201,77.1404187,,report_matched
+Delhi Gate,Delhi Metro,Violet,operational,28.6392174,77.2407795,;Delhi Gate:node/5215706753,report_matched
+Dhansa Bus Stand,Delhi Metro,Grey,operational,28.6119086,76.9785264,,report_matched
+Dhaula Kuan,Delhi Metro,Airport Express,operational,28.5918719,77.1617158,,report_matched
+Dilli Haat – INA,Delhi Metro,Yellow;Pink,operational,28.5736524,77.2075857,,report_matched
+Dilshad Garden,Delhi Metro,Red,operational,28.6758661,77.3214466,,report_matched
+Durgabai Deshmukh South Campus,Delhi Metro,Pink,operational,28.5893688,77.1693925,,report_matched
+Dwarka,Delhi Metro,Blue;Grey,operational,28.6158874,77.0224342,,report_matched
+Dwarka Mor,Delhi Metro,Blue,operational,28.61931,77.0332792,,report_matched
+Dwarka Sector 10,Delhi Metro,Blue,operational,28.5810577,77.0574996,,report_matched
+Dwarka Sector 11,Delhi Metro,Blue,operational,28.586443,77.0494433,,report_matched
+Dwarka Sector 12,Delhi Metro,Blue,operational,28.5922362,77.0407315,,report_matched
+Dwarka Sector 13,Delhi Metro,Blue,operational,28.597009,77.0335407,,report_matched
+Dwarka Sector 14,Delhi Metro,Blue,operational,28.6022218,77.0259765,,report_matched
+Dwarka Sector 21,Delhi Metro,Blue;Airport Express,operational,28.5519218,77.0585605,,report_matched
+Dwarka Sector 8,Delhi Metro,Blue,operational,28.5656109,77.0670366,,report_matched
+Dwarka Sector 9,Delhi Metro,Blue,operational,28.574272,77.0653316,,report_matched
+ESI – Basaidarapur,Delhi Metro,Pink,operational,28.6580737,77.1272678,,report_matched
+East Azad Nagar,Delhi Metro,Pink,operational,28.6646764,77.2848431,,report_matched
+East Vinod Nagar – Mayur Vihar-II,Delhi Metro,Pink,operational,28.6200437,77.3054069,,report_matched
+Escorts Mujesar,Delhi Metro,Violet,operational,28.3700968,77.3149248,,report_matched
+Ghevra Metro Station,Delhi Metro,Green,operational,28.6852384,76.9961591,,report_matched
+Ghitorni,Delhi Metro,Yellow,operational,28.493751,77.1491866,,report_matched
+Gokulpuri,Delhi Metro,Pink,operational,28.7024752,77.2861253,,report_matched
+Golf Course,Delhi Metro,Blue,operational,28.5673755,77.3463247,,report_matched
+Govind Puri,Delhi Metro,Violet,operational,28.5445521,77.2642761,,report_matched
+Greater Kailash,Delhi Metro,Magenta,operational,28.5419077,77.2384925,;Greater Kailash:node/5215706124,report_matched
+Green Park,Delhi Metro,Yellow,operational,28.5580071,77.2067933,,report_matched
+Guru Dronacharya,Delhi Metro,Yellow,operational,28.4820212,77.1022685,,report_matched
+Guru Tegh Bahadur Nagar,Delhi Metro,Yellow,operational,28.6981333,77.2063998,,report_matched
+Haiderpur Badli Mor,Delhi Metro,Yellow,operational,28.7299398,77.1491044,,report_matched
+Haiderpur Village,Delhi Metro,Magenta,operational,28.7248993,77.142467,,report_matched
+Harkesh Nagar Okhla,Delhi Metro,Violet,operational,28.5429338,77.2750407,,report_matched
+Hauz Khas,Delhi Metro,Yellow;Magenta,operational,28.5433691,77.2050447,,report_matched
+Hindon River,Delhi Metro,Red,operational,28.6734288,77.4065374,,report_matched
+IFFCO Chowk,Delhi Metro,Yellow,operational,28.4723277,77.0724222,,report_matched
+IIT Delhi,Delhi Metro,Magenta,operational,28.5470121,77.1945546,,report_matched
+IP Extension,Delhi Metro,Pink,operational,28.6319032,77.310718,,report_matched
+ITO,Delhi Metro,Violet,operational,28.6281909,77.2410437,,report_matched
+Inderlok,Delhi Metro,Red;Green,operational,28.6727066,77.1691872,;Inderlok:node/5215706727,report_matched
+Indraprastha,Delhi Metro,Blue,operational,28.6206019,77.249551,,report_matched
+Jaffrabad,Delhi Metro,Pink,operational,28.6826822,77.2748055,,report_matched
+Jagatpur Village / Wazirabad,Delhi Metro,Pink,operational,28.7211162,77.223995,,report_matched
+Jahangirpuri,Delhi Metro,Yellow,operational,28.7259717,77.162658,,report_matched
+Jama Masjid,Delhi Metro,Violet,operational,28.6500102,77.2376761,,report_matched
+Jamia Millia Islamia,Delhi Metro,Magenta,operational,28.5630488,77.2863387,,report_matched
+Janakpuri East,Delhi Metro,Blue,operational,28.633021,77.086757,,report_matched
+Janakpuri West,Delhi Metro,Blue;Magenta,operational,28.6289471,77.0779492,,report_matched
+Jangpura,Delhi Metro,Violet,operational,28.5830386,77.2393151,,report_matched
+Janpath,Delhi Metro,Violet,operational,28.6240485,77.2192587,,report_matched
+Jasola Apollo,Delhi Metro,Violet,operational,28.538176,77.283267,,report_matched
+Jasola Vihar Shaheen Bagh,Delhi Metro,Magenta,operational,28.5458279,77.2966578,,report_matched
+Jawaharlal Nehru Stadium,Delhi Metro,Violet,operational,28.5882347,77.2337833,,report_matched
+Jhandewalan,Delhi Metro,Blue,operational,28.6443188,77.1999165,,report_matched
+Jharoda Majra,Delhi Metro,Pink,operational,28.7249649,77.2137118,,report_matched
+Jhilmil,Delhi Metro,Red,operational,28.6757197,77.3123949,,report_matched
+Johri Enclave,Delhi Metro,Pink,operational,28.7128806,77.2901293,,report_matched
+Jor Bagh,Delhi Metro,Yellow,operational,28.5865094,77.2125273,,report_matched
+Kailash Colony,Delhi Metro,Violet,operational,28.5553298,77.2419637,,report_matched
+Kalindi Kunj,Delhi Metro,Magenta,operational,28.542916,77.3101107,,report_matched
+Kalkaji Mandir,Delhi Metro,Violet;Magenta,operational,28.5503522,77.2569441,,report_matched
+Kanhaiya Nagar,Delhi Metro,Red,operational,28.6824082,77.1647754,,report_matched
+Karkarduma,Delhi Metro,Blue;Pink,operational,28.6493434,77.3060686,,report_matched
+Karkarduma Court,Delhi Metro,Pink,operational,28.6536001,77.2957877,,report_matched
+Karol Bagh,Delhi Metro,Blue,operational,28.6440122,77.1885235,,report_matched
+Kashmere Gate,Delhi Metro,Red;Yellow;Violet,operational,28.6674493,77.2282488,,report_matched
+Kaushambi,Delhi Metro,Blue,operational,28.6452857,77.3243429,,report_matched
+Keshav Puram,Delhi Metro,Red,operational,28.6889264,77.1616833,,report_matched
+Khajuri Khas,Delhi Metro,Pink,operational,28.7052606,77.2544989,,report_matched
+Khan Market,Delhi Metro,Violet,operational,28.6022446,77.2291281,,report_matched
+Kirti Nagar,Delhi Metro,Blue;Green,operational,28.6545409,77.1513605,,report_matched
+Kohat Enclave,Delhi Metro,Red,operational,28.6980415,77.1405393,,report_matched
+Krishna Nagar,Delhi Metro,Pink,operational,28.6578127,77.2901199,,report_matched
+Krishna Park Extension,Delhi Metro,Magenta,operational,28.6477917,77.0843425,,report_matched
+Lajpat Nagar,Delhi Metro,Violet;Pink,operational,28.56958,77.2385055,;Lajpat Nagar:node/5215706351,report_matched
+Lal Quila,Delhi Metro,Violet,operational,28.657483,77.2366607,,report_matched
+Laxmi Nagar,Delhi Metro,Blue,operational,28.6305974,77.277523,,report_matched
+Lok Kalyan Marg,Delhi Metro,Yellow,operational,28.5973513,77.2110967,,report_matched
+MG Road,Delhi Metro,Yellow,operational,28.4795543,77.0798926,,report_matched
+Madhuban Chowk (Pitampura),Delhi Metro,Red;Magenta,operational,28.7035674,77.1300725,,report_matched
+Madipur,Delhi Metro,Green,operational,28.6764752,77.1193599,,report_matched
+Maharaja Surajmal Stadium,Delhi Metro,Green,operational,28.6818775,77.074,,report_matched
+Majlis Park,Delhi Metro,Pink;Magenta,operational,28.724403,77.1818406,,report_matched
+Major Mohit Sharma Rajendra Nagar,Delhi Metro,Red,operational,28.6776112,77.3581426,,report_matched
+Malviya Nagar,Delhi Metro,Yellow,operational,28.5290656,77.2048241,,report_matched
+Mandawali – West Vinod Nagar,Delhi Metro,Pink,operational,28.624979,77.3044525,,report_matched
+Mandi House,Delhi Metro,Blue;Violet,operational,28.6256122,77.2341966,,report_matched
+Mansarovar Park,Delhi Metro,Red,operational,28.675385,77.3008678,,report_matched
+Maujpur – Babarpur,Delhi Metro,Pink,operational,28.6920781,77.2796973,,report_matched
+Mayapuri,Delhi Metro,Pink,operational,28.6371795,77.1297333,,report_matched
+Mayur Vihar Extension,Delhi Metro,Blue,operational,28.5941915,77.2946235,,report_matched
+Mayur Vihar Phase-1,Delhi Metro,Blue;Pink,operational,28.6036425,77.2909319,,report_matched
+Mewala Maharajpur,Delhi Metro,Violet,operational,28.4484805,77.3082941,,report_matched
+Millennium City Centre Gurugram,Delhi Metro,Yellow,operational,28.4593429,77.0726571,,report_matched
+Model Town,Delhi Metro,Yellow,operational,28.7027136,77.1939912,,report_matched
+Mohan Estate,Delhi Metro,Violet,operational,28.5195804,77.2946029,,report_matched
+Mohan Nagar,Delhi Metro,Red,operational,28.6785372,77.3840026,,report_matched
+Moolchand,Delhi Metro,Violet,operational,28.5644044,77.2342555,,report_matched
+Moti Nagar,Delhi Metro,Blue,operational,28.657859,77.1424288,,report_matched
+Mundka,Delhi Metro,Green,operational,28.6824341,77.0305741,,report_matched
+Mundka Industrial Area,Delhi Metro,Green,operational,28.6833701,77.0171485,,report_matched
+Munirka,Delhi Metro,Magenta,operational,28.5568967,77.1750592,,report_matched
+NHPC Chowk,Delhi Metro,Violet,operational,28.4576936,77.3074035,,report_matched
+NSIC Okhla,Delhi Metro,Magenta,operational,28.5544917,77.2648773,,report_matched
+Najafgarh,Delhi Metro,Grey,operational,28.6124504,76.9865067,,report_matched
+Nangli,Delhi Metro,Grey,operational,28.6173003,77.0104375,,report_matched
+Nangloi,Delhi Metro,Green,operational,28.6824007,77.0647319,,report_matched
+Nangloi Railway Station,Delhi Metro,Green,operational,28.6822009,77.0562463,,report_matched
+Naraina Vihar,Delhi Metro,Pink,operational,28.6243852,77.1364438,,report_matched
+Nawada,Delhi Metro,Blue,operational,28.6202758,77.0450787,,report_matched
+Neelam Chowk Ajronda,Delhi Metro,Violet,operational,28.3976637,77.3123589,,report_matched
+Nehru Enclave,Delhi Metro,Magenta,operational,28.5460584,77.2515057,,report_matched
+Nehru Place,Delhi Metro,Violet,operational,28.5514171,77.2517386,,report_matched
+Netaji Subhash Place,Delhi Metro,Red;Pink,operational,28.6947146,77.1542607,,report_matched
+New Ashok Nagar,Delhi Metro,Blue,operational,28.5890885,77.3015085,,report_matched
+New Delhi,Delhi Metro,Yellow;Airport Express,operational,28.6434826,77.2227421,;New Delhi:node/5215706722,report_matched
+Nirman Vihar,Delhi Metro,Blue,operational,28.6364592,77.2868145,,report_matched
+Noida City Centre,Delhi Metro,Blue,operational,28.5747334,77.3561638,,report_matched
+Noida Electronic City,Delhi Metro,Blue,operational,28.6282627,77.3750033,,report_matched
+Noida Sector 15,Delhi Metro,Blue,operational,28.5848835,77.3116118,,report_matched
+Noida Sector 16,Delhi Metro,Blue,operational,28.578081,77.3177778,,report_matched
+Noida Sector 18,Delhi Metro,Blue,operational,28.5707583,77.3260756,,report_matched
+Noida Sector 34,Delhi Metro,Blue,operational,28.5802538,77.3634917,,report_matched
+Noida Sector 52,Delhi Metro,Blue,operational,28.5868739,77.3730237,,report_matched
+Noida Sector 59,Delhi Metro,Blue,operational,28.6065279,77.3726828,,report_matched
+Noida Sector 61,Delhi Metro,Blue,operational,28.5975854,77.3722663,,report_matched
+Noida Sector 62,Delhi Metro,Blue,operational,28.6169861,77.3735885,,report_matched
+Okhla Bird Sanctuary,Delhi Metro,Magenta,operational,28.5529418,77.321595,,report_matched
+Okhla Vihar,Delhi Metro,Magenta,operational,28.5612999,77.291877,,report_matched
+Old Faridabad,Delhi Metro,Violet,operational,28.4108327,77.3114058,,report_matched
+Palam,Delhi Metro,Magenta,operational,28.5889102,77.0830764,,report_matched
+Panchsheel Park,Delhi Metro,Magenta,operational,28.5423747,77.2210916,,report_matched
+Pandit Shree Ram Sharma,Delhi Metro,Green,operational,28.689281,76.9511988,,report_matched
+Paschim Vihar East,Delhi Metro,Green,operational,28.6773563,77.1122823,,report_matched
+Paschim Vihar West,Delhi Metro,Green,operational,28.6786018,77.1022154,,report_matched
+Patel Chowk,Delhi Metro,Yellow,operational,28.6229664,77.214031,,report_matched
+Patel Nagar,Delhi Metro,Blue,operational,28.6450127,77.1692817,,report_matched
+Peera Garhi,Delhi Metro,Green,operational,28.6798074,77.0926793,;Peeragarhi Chowk:node/5215706471,report_matched
+Pratap Nagar,Delhi Metro,Red,operational,28.6667177,77.1988974,,report_matched
+Preet Vihar,Delhi Metro,Blue,operational,28.6414176,77.2952819,,report_matched
+Pul Bangash,Delhi Metro,Red,operational,28.6664068,77.2074156,;Pul Bangash:node/5215706590,report_matched
+Punjabi Bagh,Delhi Metro,Green,operational,28.672995,77.1461239,,report_matched
+Punjabi Bagh West,Delhi Metro,Green;Pink,operational,28.6727671,77.1391976,,report_matched
+Qutab Minar,Delhi Metro,Yellow,operational,28.512951,77.1864532,,report_matched
+R.K. Puram,Delhi Metro,Magenta,operational,28.5503805,77.1855231,,report_matched
+Raj Bagh,Delhi Metro,Red,operational,28.6770876,77.3468279,,report_matched
+Raja Nahar Singh,Delhi Metro,Violet,operational,28.340002,77.3164509,,report_matched
+Rajdhani Park,Delhi Metro,Green,operational,28.6823085,77.0439437,,report_matched
+Rajendra Place,Delhi Metro,Blue,operational,28.6424955,77.1782756,,report_matched
+Rajiv Chowk,Delhi Metro,Yellow;Blue,operational,28.6327062,77.2193123,,report_matched
+Rajouri Garden,Delhi Metro,Blue;Pink,operational,28.6511896,77.1242597,,report_matched
+Ramakrishna Ashram Marg,Delhi Metro,Blue,operational,28.6392436,77.2085787,;R K Ashram Marg:node/5215706618,report_matched
+Ramesh Nagar,Delhi Metro,Blue,operational,28.6527444,77.1316496,,report_matched
+Rithala,Delhi Metro,Red,operational,28.7208064,77.1071813,,report_matched
+Rohini East,Delhi Metro,Red,operational,28.7075774,77.1259971,,report_matched
+"Rohini Sector 18, 19",Delhi Metro,Yellow,operational,28.7383795,77.1398526,,report_matched
+Rohini West,Delhi Metro,Red,operational,28.7149569,77.115385,,report_matched
+Sadar Bazaar Cantonment,Delhi Metro,Magenta,operational,28.5771145,77.1111279,,report_matched
+Saket,Delhi Metro,Yellow,operational,28.521168,77.2022237,,report_matched
+Samaypur Badli,Delhi Metro,Yellow,operational,28.7446411,77.1382701,,report_matched
+Sant Surdas (Sihi),Delhi Metro,Violet,operational,28.354686,77.3162474,,report_matched
+Sarai,Delhi Metro,Violet,operational,28.478084,77.3048262,,report_matched
+Sarai Kale Khan – Nizamuddin,Delhi Metro,Pink,operational,28.5887494,77.2572494,,report_matched
+Sarita Vihar,Delhi Metro,Violet,operational,28.5286435,77.28835,,report_matched
+Sarojini Nagar,Delhi Metro,Pink,operational,28.575817,77.1980786,,report_matched
+Satguru Ram Singh Marg,Delhi Metro,Green,operational,28.6620531,77.1577026,,report_matched
+Sector 28,Delhi Metro,Violet,operational,28.4382126,77.3090597,,report_matched
+Seelampur,Delhi Metro,Red,operational,28.6698165,77.2668137,,report_matched
+Seva Teerth,Delhi Metro,Yellow,operational,28.6095136,77.211796,,report_matched
+Shadipur,Delhi Metro,Blue,operational,28.6515829,77.1582587,,report_matched
+Shahdara,Delhi Metro,Red,operational,28.6734298,77.2898858,,report_matched
+Shaheed Nagar,Delhi Metro,Red,operational,28.6766619,77.3339154,,report_matched
+Shaheed Sthal (New Bus Adda),Delhi Metro,Red,operational,28.6706449,77.4154736,,report_matched
+Shakurpur,Delhi Metro,Pink,operational,28.6857668,77.1496094,,report_matched
+Shalimar Bagh,Delhi Metro,Pink,operational,28.7022144,77.1649348,,report_matched
+Shankar Vihar,Delhi Metro,Magenta,operational,28.5608462,77.1402814,,report_matched
+Shastri Nagar,Delhi Metro,Red,operational,28.6700885,77.1818589,,report_matched
+Shastri Park,Delhi Metro,Red,operational,28.6684339,77.2505301,,report_matched
+Shiv Vihar,Delhi Metro,Pink,operational,28.721381,77.2894599,,report_matched
+Shivaji Park,Delhi Metro,Green,operational,28.6750317,77.1304722,,report_matched
+Shivaji Stadium,Delhi Metro,Airport Express,operational,28.6288963,77.2113218,,report_matched
+Shree Ram Mandir Mayur Vihar,Delhi Metro,Pink,operational,28.6058619,77.2987023,,report_matched
+Shyam Park,Delhi Metro,Red,operational,28.6782281,77.3706454,,report_matched
+Sikanderpur,Delhi Metro,Yellow,operational,28.4812716,77.0930017,,report_matched
+Sir M. Vishweshwaraiah Moti Bagh,Delhi Metro,Pink,operational,28.5785326,77.175741,,report_matched
+Sonia Vihar / Nanaksar,Delhi Metro,Pink,operational,28.7087185,77.2425095,,report_matched
+Soorghat,Delhi Metro,Pink,operational,28.7102223,77.2274526,,report_matched
+South Extension,Delhi Metro,Pink,operational,28.5685664,77.2205677,,report_matched
+Subhash Nagar,Delhi Metro,Blue,operational,28.6404593,77.1051815,,report_matched
+Sukhdev Vihar,Delhi Metro,Magenta,operational,28.5597477,77.2749004,,report_matched
+Sultanpur,Delhi Metro,Yellow,operational,28.4991235,77.1613745,,report_matched
+Supreme Court,Delhi Metro,Blue,operational,28.6234752,77.2425278,,report_matched
+Tagore Garden,Delhi Metro,Blue,operational,28.6437265,77.11282,,report_matched
+Terminal 1 – IGI Airport,Delhi Metro,Magenta,operational,28.564835,77.1226566,;Golden Line Phase V(A):approved_tendering,report_matched
+Tikri Border,Delhi Metro,Green,operational,28.6880254,76.9640828,,report_matched
+Tikri Kalan,Delhi Metro,Green,operational,28.6868849,76.9772082,,report_matched
+Tilak Nagar,Delhi Metro,Blue,operational,28.6365482,77.0964961,,report_matched
+Tis Hazari,Delhi Metro,Red,operational,28.6671626,77.2166306,,report_matched
+Trilokpuri – Sanjay Lake,Delhi Metro,Pink,operational,28.613453,77.3088549,,report_matched
+Tughlakabad,Delhi Metro,Violet,operational,28.5024441,77.299305,,report_matched
+Udyog Nagar,Delhi Metro,Green,operational,28.681103,77.0808492,,report_matched
+Uttam Nagar East,Delhi Metro,Blue,operational,28.6248465,77.0652861,,report_matched
+Uttam Nagar West,Delhi Metro,Blue,operational,28.621757,77.0557122,,report_matched
+Uttari Pitampura – Prashant Vihar,Delhi Metro,Magenta,operational,28.7130743,77.1387306,,report_matched
+Vaishali,Delhi Metro,Blue,operational,28.6496701,77.339575,,report_matched
+Vasant Vihar,Delhi Metro,Magenta,operational,28.557827,77.1611168,,report_matched
+Vidhan Sabha,Delhi Metro,Yellow,operational,28.6863222,77.2217271,,report_matched
+Vinobapuri,Delhi Metro,Pink,operational,28.565871,77.2492973,,report_matched
+Vishwavidyalaya,Delhi Metro,Yellow,operational,28.6950772,77.2147459,,report_matched
+Welcome,Delhi Metro,Red;Pink,operational,28.6724018,77.2770239,,report_matched
+Yamuna Bank,Delhi Metro,Blue,operational,28.6233124,77.268013,,report_matched
+Yamuna Vihar,Delhi Metro,Pink,operational,28.7023762,77.2773106,,report_matched
+Yashobhoomi Dwarka Sector 25,Delhi Metro,Airport Express,operational,28.5508323,77.0453073,,report_matched
+Ghaziabad,Delhi Metro,,proposed,28.678319,77.3818702,,provisional_corridor_assignment
+Loni Border,Delhi Metro,,proposed,28.7378204,77.2608628,,provisional_corridor_assignment
+Ajmal Khan Park,Delhi Metro,,under_construction,28.6533053,77.195888,,provisional_corridor_assignment
+Ambedkar Nagar,Delhi Metro,,under_construction,28.51536,77.2278226,,provisional_corridor_assignment
+Anandamayee Marg,Delhi Metro,,under_construction,28.5042205,77.2792918,,provisional_corridor_assignment
+Andrews Ganj,Delhi Metro,,under_construction,28.5623116,77.2323923,,provisional_corridor_assignment
+Ashok Vihar,Delhi Metro,,under_construction,28.6994533,77.1848256,,provisional_corridor_assignment
+Daya Basti,Delhi Metro,,under_construction,28.6676302,77.1804922,,provisional_corridor_assignment
+Derawal Nagar,Delhi Metro,,under_construction,28.6927453,77.1903855,,provisional_corridor_assignment
+District Court,Delhi Metro,,under_construction,28.5268046,77.2209704,,provisional_corridor_assignment
+Ghanta Ghar/Sabji Manti,Delhi Metro,,under_construction,28.6773532,77.2017259,,provisional_corridor_assignment
+Keshavpur,Delhi Metro,,under_construction,28.6514928,77.0866987,,provisional_corridor_assignment
+Mahipalpur,Delhi Metro,,under_construction,28.5413109,77.1298959,,provisional_corridor_assignment
+Mangolpuri,Delhi Metro,,under_construction,28.6873187,77.0960253,,provisional_corridor_assignment
+Mashoodpur,Delhi Metro,,under_construction,28.5259481,77.1538696,,provisional_corridor_assignment
+Meerabagh,Delhi Metro,,under_construction,28.6619965,77.0917521,,provisional_corridor_assignment
+Nabi Karim,Delhi Metro,,under_construction,28.6527507,77.2112115,,provisional_corridor_assignment
+Paschim Vihar,Delhi Metro,,under_construction,28.6684946,77.0928296,,provisional_corridor_assignment
+Pushpanjali,Delhi Metro,,under_construction,28.6956173,77.1088024,,provisional_corridor_assignment
+Rajpura,Delhi Metro,,under_construction,28.6864743,77.1949101,,provisional_corridor_assignment
+Sadar Bazar,Delhi Metro,,under_construction,28.6593478,77.2159315,,provisional_corridor_assignment
+Saket G Block,Delhi Metro,,under_construction,28.5173464,77.2182186,,provisional_corridor_assignment
+Sarai Rohilla,Delhi Metro,,under_construction,28.6598426,77.1850951,,provisional_corridor_assignment
+Tigri,Delhi Metro,,under_construction,28.5122163,77.2439236,,provisional_corridor_assignment
+Tughlakabad Railway Colony,Delhi Metro,,under_construction,28.5015735,77.290823,,provisional_corridor_assignment
+Vasantkunj Sector D,Delhi Metro,,under_construction,28.5343676,77.142188,,provisional_corridor_assignment
+West Enclave,Delhi Metro,,under_construction,28.6930987,77.1010564,,provisional_corridor_assignment
+Ashok Vihar,Gurugram Metro expansion,,approved_tendering,28.4867,77.0199,,estimated
+Bajghera Road,Gurugram Metro expansion,,approved_tendering,28.50146,77.02794,,estimated
+Cyber City,Gurugram Metro expansion,,approved_tendering,28.4988,77.09008,,estimated
+Palam Vihar,Gurugram Metro expansion,,approved_tendering,28.50931,77.04376,,estimated
+Palam Vihar Extension,Gurugram Metro expansion,,approved_tendering,28.50545,77.03789,,estimated
+Sector 21,Gurugram Metro expansion,,approved_tendering,28.50905,77.07285,,estimated
+Sector 22,Gurugram Metro expansion,,approved_tendering,28.50266,77.06596,,estimated
+Sector 23A,Gurugram Metro expansion,,approved_tendering,28.50506,77.05384,,estimated
+Sector 3,Gurugram Metro expansion,,approved_tendering,28.49561,77.02118,,estimated
+Sector 4,Gurugram Metro expansion,,approved_tendering,28.4722,77.01455,,estimated
+Sector 5,Gurugram Metro expansion,,approved_tendering,28.47911,77.01544,,estimated
+Sector 7,Gurugram Metro expansion,,approved_tendering,28.46794,77.00242,,estimated
+Udyog Vihar Phase 1,Gurugram Metro expansion,,approved_tendering,28.50732,77.08293,,estimated
+Basai Village,Gurugram Metro expansion,,under_construction,28.46129,76.99056,,estimated
+Cyber Park,Gurugram Metro expansion,,under_construction,28.44373,77.05831,,estimated
+Hero Honda Chowk,Gurugram Metro expansion,,under_construction,28.43468,77.01174,,estimated
+Millennium City Centre,Gurugram Metro expansion,,under_construction,28.45849,77.07324,,estimated
+Sector 10,Gurugram Metro expansion,,under_construction,28.44971,76.9963,,estimated
+Sector 101 (Dwarka Expressway spur),Gurugram Metro expansion,,under_construction,28.47499,76.98163,,estimated
+Sector 37,Gurugram Metro expansion,,under_construction,28.45503,76.99234,,estimated
+Sector 45,Gurugram Metro expansion,,under_construction,28.45211,77.06635,,estimated
+Sector 47,Gurugram Metro expansion,,under_construction,28.43375,77.04848,,estimated
+Sector 48,Gurugram Metro expansion,,under_construction,28.42736,77.0319,,estimated
+Sector 72A,Gurugram Metro expansion,,under_construction,28.42643,77.02475,,estimated
+Sector 9,Gurugram Metro expansion,,under_construction,28.46541,76.99502,,estimated
+Subhash Chowk,Gurugram Metro expansion,,under_construction,28.42976,77.04185,,estimated
+Udyog Vihar Phase 6,Gurugram Metro expansion,,under_construction,28.44253,77.00089,,estimated
+Begumpul,Meerut Metro,,operational,28.9967378,77.7056015,,manual_confirmed
+Bhaisali,Meerut Metro,,operational,28.9880918,77.7003171,,manual_confirmed
+Brahmpuri,Meerut Metro,,operational,28.9602963,77.684812,,manual_confirmed
+Daurli,Meerut Metro,,operational,29.0407063,77.7068561,,manual_confirmed
+MES Colony,Meerut Metro,,operational,29.0159642,77.7046213,,manual_confirmed
+Meerut Central,Meerut Metro,,operational,28.9728721,77.6906029,,manual_confirmed
+Meerut North,Meerut Metro,,operational,29.053349,77.7080168,,manual_confirmed
+Meerut South,Meerut Metro,,operational,28.9047287,77.6328394,,manual_confirmed
+Modipuram,Meerut Metro,,operational,29.0723286,77.7088842,,manual_confirmed
+Partapur,Meerut Metro,,operational,28.922018,77.6505847,,manual_confirmed
+Rithani,Meerut Metro,,operational,28.9320375,77.6605476,,manual_confirmed
+Shatabdi Nagar,Meerut Metro,,operational,28.9477478,77.673876,,manual_confirmed
+Baccha Park,Meerut Metro,,proposed,28.9888247,77.7061491,,manual_confirmed
+Gandhi Ashram,Meerut Metro,,proposed,28.9708807,77.7205569,,manual_confirmed
+Hapur Adda Chauraha,Meerut Metro,,proposed,28.9731014,77.7146331,,manual_confirmed
+Jagrati Vihar,Meerut Metro,,proposed,28.9468722,77.7655513,,manual_confirmed
+Meerut Cantt. Railway Station,Meerut Metro,,proposed,29.0165319,77.6876912,,manual_confirmed
+Rajban Bazar,Meerut Metro,,proposed,29.0049137,77.6976005,,manual_confirmed
+Shahpeer Gate,Meerut Metro,,proposed,28.9786396,77.7114451,,manual_confirmed
+Sharadhapuri Phase 2,Meerut Metro,,proposed,29.0322573,77.6754129,,manual_confirmed
+Tej Garhi,Meerut Metro,,proposed,28.9644047,77.7383662,,manual_confirmed
+Modipuram Depot,Meerut Metro,,under_construction,29.0847721,77.7024853,,manual_confirmed
+Anand Vihar,Namo Bharat,,operational,28.64747,77.3168,,verified
+Begumpul,Namo Bharat,,operational,28.9967378,77.7056015,,manual_confirmed
+Duhai,Namo Bharat,,operational,28.7270172,77.4714071,,manual_confirmed
+Duhai Depot,Namo Bharat,,operational,28.7422822,77.4676413,,manual_confirmed
+Ghaziabad,Namo Bharat,,operational,28.6725546,77.4137315,,manual_confirmed
+Guldhar,Namo Bharat,,operational,28.6995434,77.4457502,,manual_confirmed
+Meerut South,Namo Bharat,,operational,28.9047287,77.6328394,,manual_confirmed
+Modinagar North,Namo Bharat,,operational,28.8434879,77.5831957,,manual_confirmed
+Modinagar South,Namo Bharat,,operational,28.8177287,77.5567409,,manual_confirmed
+Modipuram,Namo Bharat,,operational,29.0723286,77.7088842,,manual_confirmed
+Murad Nagar,Namo Bharat,,operational,28.7703816,77.5107041,,manual_confirmed
+New Ashok Nagar,Namo Bharat,,operational,28.5900783,77.2984174,,manual_confirmed
+Sahibabad,Namo Bharat,,operational,28.6676391,77.3681322,,manual_confirmed
+Sarai Kale Khan,Namo Bharat,,operational,28.58919,77.25807,,verified
+Shatabdi Nagar,Namo Bharat,,operational,28.9477478,77.673876,,manual_confirmed
+Alpha 1,Noida Metro,,operational,28.4710345,77.5127373,,manual_confirmed
+Delta 1,Noida Metro,,operational,28.4784766,77.5257314,,manual_confirmed
+Depot Station,Noida Metro,,operational,28.4890137,77.5440093,,manual_confirmed
+GNIDA Office,Noida Metro,,operational,28.4846826,77.5365039,,manual_confirmed
+Knowledge Park II,Noida Metro,,operational,28.4570041,77.5002518,,manual_confirmed
+NSEZ,Noida Metro,,operational,28.5324041,77.3947544,,manual_confirmed
+Noida Sector 101,Noida Metro,,operational,28.5560481,77.3849489,,manual_confirmed
+Noida Sector 137,Noida Metro,,operational,28.5107689,77.4036068,,manual_confirmed
+Noida Sector 142,Noida Metro,,operational,28.4990497,77.4127688,,manual_confirmed
+Noida Sector 143,Noida Metro,,operational,28.4942558,77.4223772,,manual_confirmed
+Noida Sector 144,Noida Metro,,operational,28.4862877,77.433077,,manual_confirmed
+Noida Sector 145,Noida Metro,,operational,28.4789957,77.44241,,manual_confirmed
+Noida Sector 146,Noida Metro,,operational,28.4688192,77.4552077,,manual_confirmed
+Noida Sector 147,Noida Metro,,operational,28.4593549,77.466115,,manual_confirmed
+Noida Sector 148,Noida Metro,,operational,28.4480552,77.4766042,,manual_confirmed
+Noida Sector 51,Noida Metro,,operational,28.585548,77.375374,,verified
+Noida Sector 76,Noida Metro,,operational,28.5653305,77.3796581,,manual_confirmed
+Noida Sector 81,Noida Metro,,operational,28.5492993,77.3899489,,manual_confirmed
+Noida Sector 83,Noida Metro,,operational,28.5222688,77.3964456,,manual_confirmed
+Pari Chowk,Noida Metro,,operational,28.4631628,77.5081412,,manual_confirmed
+Rainbow Metro Station,Noida Metro,,operational,28.5743583,77.3782348,,manual_confirmed
+Bodaki,Noida Metro,,proposed,28.5075914,77.5635279,,manual_confirmed
+Greater Noida Sector 4 Station,Noida Metro,,proposed,28.6056728,77.4296303,,manual_confirmed
+Junpat Village,Noida Metro,,proposed,28.4952335,77.5548429,,manual_confirmed
+Noida Office,Noida Metro,,proposed,28.5453808,77.3377141,,manual_confirmed
+Noida Sector 44,Noida Metro,,proposed,28.5512763,77.3352465,,manual_confirmed
+Noida Sector 61,Noida Metro,,proposed,28.5975718,77.3724805,,manual_confirmed
+Noida Sector 70,Noida Metro,,proposed,28.6007345,77.3832359,,manual_confirmed
+Belvedere Towers,Rapid Metro Gurugram,,operational,28.4917023,77.0881318,,manual_confirmed
+Cyber City,Rapid Metro Gurugram,,operational,28.4980703,77.0892567,,manual_confirmed
+DLF Phase 1,Rapid Metro Gurugram,,operational,28.4714258,77.0939606,,manual_confirmed
+DLF Phase 2,Rapid Metro Gurugram,,operational,28.4875596,77.0929909,,manual_confirmed
+Moulsari Avenue Station,Rapid Metro Gurugram,,operational,28.5007775,77.0946306,,manual_confirmed
+Phase 3 Station,Rapid Metro Gurugram,,operational,28.4935677,77.093661,,manual_confirmed
+Sector 42-43,Rapid Metro Gurugram,,operational,28.4574254,77.0969529,,manual_confirmed
+Sector 53-54,Rapid Metro Gurugram,,operational,28.4463829,77.1004632,,manual_confirmed
+Sector 54 Chowk,Rapid Metro Gurugram,,operational,28.4329768,77.1048971,,manual_confirmed
+Sector 55–56,Rapid Metro Gurugram,,operational,28.4233556,77.1051327,,manual_confirmed
+Sikanderpur RMRG Station,Rapid Metro Gurugram,,operational,28.4809969,77.0944367,,manual_confirmed
